@@ -38,5 +38,6 @@ You no longer have to wait until the time to rate fellows on LMS or Pulse to rec
     * ![image](https://user-images.githubusercontent.com/6097630/52912205-8cd55400-32ae-11e9-9e08-186aa4b72865.png)
 * After you submit the dialog you get a confirmation that the feedback has been recorded. This confirmation will be sent either as an [_ephemeral_ message](https://api.slack.com/methods/chat.postEphemeral) (as shown below) or a direct message from the __Andela Teams__ bot.
     * ![image](https://user-images.githubusercontent.com/6097630/52912240-e178cf00-32ae-11e9-8eed-663580c274f7.png)
+* The users being targeted by the recorded feedback are also informed of the feedback via direct messages from the `Andela Teams` bot.
 
 ### Feedback Analytics
