@@ -14,10 +14,11 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
     * ![image](https://user-images.githubusercontent.com/6097630/52911463-66aab680-32a4-11e9-8ea4-a060a9d228b0.png)
 
 ### Joining or Leaving Repos/Projects
-* After a Github repo or PT project is created the URL to the repo/project is sent to you.
-* Share this URL with people you want to be added to the repo/link, asking them to react to the URL with the `:add_me:` emoji
-* Those who react with that emoji will be added with the default membership permissions to the repo/project. You can proceed to upgrade or downgrade their memberships on the respective services.
-* To leave a repo/project remove your `:add_me:` reaction from the URL of that repo/project.
+* After a Github repo or PT project is created, the app sends the URL to the repo/project to you.
+* Share this URL with people you want to be added to the repo/link, asking them to find and click the action item `Join repo/project` to join.
+    * ![image](https://user-images.githubusercontent.com/6097630/52913026-d5ded580-32b9-11e9-9744-b442ab83d802.png)
+* Those who click the `Join repo/project` action item will be added with the default membership permissions to the repo/project. You can proceed to upgrade or downgrade their memberships on the respective services.
+* To leave a repo/project click the `Leave repo/project` action item on the URL of that repo/project.
 * To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
 
 ### Record Feedback, Anytime
