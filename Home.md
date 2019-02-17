@@ -2,6 +2,7 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 
 ### Creating Repos, Projects
 * run the `/team` or `/teams` command on Slack
+> test
 * Click the `Create Team` button
 * Enter the name of your team and the name of the project the team will be working on, and click `Create`
 * You will be presented with buttons bearing possible names for the Github repo and PT project you wish to create. Click any of the buttons.
