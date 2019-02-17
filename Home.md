@@ -1,6 +1,6 @@
 Andela Teams Slack integration allows us to perform certain team-oriented operations from within Slack.
 
-### Creating Repos, Projects
+### Creating Repos/Projects
 * Run the `/team` or `/teams` Slack command.
     * ![image](https://user-images.githubusercontent.com/6097630/52911289-fdc23f00-32a1-11e9-832a-ed894b5b1d79.png)
 * Click the `Create Team` button.
@@ -12,7 +12,7 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 * You may also want to customize the Github repo and Pt project. To do this click `Custom...` and fill the dialog that comes up.
     * ![image](https://user-images.githubusercontent.com/6097630/52911463-66aab680-32a4-11e9-8ea4-a060a9d228b0.png)
 
-### Joining or Leaving Repos, Projects
+### Joining or Leaving Repos/Projects
 * After a Github repo or PT project is created the URL to the repo/project is sent to you.
 * Share this URL with people you want to be added to the repo/link, asking them to react to the URL with the `:add_me:` emoji
 * Those who react with that emoji will be added with the default membership permissions to the repo/project. You can proceed to upgrade or downgrade their memberships on the respective services.
