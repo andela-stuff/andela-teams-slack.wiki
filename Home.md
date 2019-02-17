@@ -18,7 +18,7 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 * Share this URL with people you want to be added to the repo/link, asking them to react to the URL with the `:add_me:` emoji
 * Those who react with that emoji will be added with the default membership permissions to the repo/project. You can proceed to upgrade or downgrade their memberships on the respective services.
 * To leave a repo/project remove your `:add_me:` reaction from the URL of that repo/project.
-* To avoid abuse, only repos/projects created using this app can be joined or left this way.
+* To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
 
 ### Record Feedback, Anytime
 You no longer have to wait until the time to rate fellows on LMS to record feedback. You can do this anytime.
