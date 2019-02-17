@@ -25,3 +25,5 @@ You no longer have to wait until the time to rate fellows on LMS to record feedb
 * Start by leaving the feedback on Slack. This can be done anywhere (as a DM to the fellow, in a multi-DM, in a channel, to yourself...).
 * Having identified the message you want to save as feedback, find and click the `Mark as feedback...` action item on that message
 * A dialog will show up, giving you the opportunity to supply relevant info.
+
+### Feedback Analytics
