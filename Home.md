@@ -17,6 +17,8 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 * After a Github repo or PT project is created, the app sends the URL to the repo/project to you.
 * Share this URL with people you want to be added to the repo/link, asking them to find and click the action item `Join repo/project` to join.
     * ![image](https://user-images.githubusercontent.com/6097630/52913026-d5ded580-32b9-11e9-9744-b442ab83d802.png)
+    * If this action item isn't visible, you'll have to search for more message actions:
+    * ![image](https://user-images.githubusercontent.com/6097630/52912029-0ddf1c00-32ac-11e9-8bd9-84b0c7729fc7.png)
 * Those who click the `Join repo/project` action item will be added with the default membership permissions to the repo/project. You can proceed to upgrade or downgrade their memberships on the respective services.
 * To leave a repo/project click the `Leave repo/project` action item on the URL of that repo/project.
 * To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
@@ -26,7 +28,7 @@ You no longer have to wait until the time to rate fellows on LMS or Pulse to rec
 * You can mark any message on Slack as feedback irrespective of the user who posted the message and irrespective of the channel (public channel, private channel, DM, multi-DM,...) in which the message was posted.
 * Having identified the message you want to save as feedback, find and click the `Mark as feedback...` action item on that message.
     * ![image](https://user-images.githubusercontent.com/6097630/52911992-98734b80-32ab-11e9-9ad8-f6cd17888b5f.png)
-    * If this action isn't visible, you'll have to search for more message actions:
+    * If this action item isn't visible, you'll have to search for more message actions:
     * ![image](https://user-images.githubusercontent.com/6097630/52912029-0ddf1c00-32ac-11e9-8bd9-84b0c7729fc7.png)
     * ![image](https://user-images.githubusercontent.com/6097630/52912043-37984300-32ac-11e9-8e1f-f9b258ed30f6.png)
 * A dialog will show up, giving you the opportunity to supply relevant info.
