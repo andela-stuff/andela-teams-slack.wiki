@@ -9,7 +9,8 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
     * ![image](https://user-images.githubusercontent.com/6097630/52911367-39113d80-32a3-11e9-892b-e1ab8ce69e7c.png)
 * You will be presented with buttons bearing possible names for the Github repo and PT project you wish to create. Click any of the buttons.
     * ![image](https://user-images.githubusercontent.com/6097630/52911407-bc329380-32a3-11e9-8ec8-4b5bbdbede17.png)
-* You may also want to customize the Github repo and Pt project. To do this click `Custom...` and fill the dialog that comes up
+* You may also want to customize the Github repo and Pt project. To do this click `Custom...` and fill the dialog that comes up.
+    * ![image](https://user-images.githubusercontent.com/6097630/52911463-66aab680-32a4-11e9-8ea4-a060a9d228b0.png)
 
 ### Joining or Leaving Repos, Projects
 * After a Github repo or PT project is created the URL to the repo/project is sent to you.
