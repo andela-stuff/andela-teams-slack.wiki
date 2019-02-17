@@ -21,9 +21,10 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 * To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
 
 ### Record Feedback, Anytime
-You no longer have to wait until the time to rate fellows on LMS to record feedback. You can do this anytime.
-* Start by leaving the feedback on Slack. This can be done anywhere (as a DM to the fellow, in a multi-DM, in a channel, to yourself...).
-* Having identified the message you want to save as feedback, find and click the `Mark as feedback...` action item on that message
+You no longer have to wait until the time to rate fellows on LMS or Pulse to record feedback. You can do this anytime.
+* You can mark any message on Slack as feedback irrespective of the user who posted the message and irrespective of the channel (public channel, private channel, DM, multi-DM,...) in which the message was posted.
+* Having identified the message you want to save as feedback, find and click the `Mark as feedback...` action item on that message.
+    * ![image](https://user-images.githubusercontent.com/6097630/52911870-20f0ec80-32aa-11e9-995d-fce703bc6739.png)
 * A dialog will show up, giving you the opportunity to supply relevant info.
 
 ### Feedback Analytics
