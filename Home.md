@@ -15,6 +15,7 @@ Andela Teams Slack integration allows us to perform certain team-oriented operat
 
 ### Joining or Leaving Repos/Projects
 * After a Github repo or PT project is created, the app sends the URL to the repo/project to you.
+    * ![image](https://user-images.githubusercontent.com/6097630/53237574-54ab8800-3697-11e9-99bc-d8f473fb3937.png)
 * Share this URL with people you want to be added to the repo/link, asking them to find and click the action item `Join repo/project` to join.
     * ![image](https://user-images.githubusercontent.com/6097630/52913026-d5ded580-32b9-11e9-9744-b442ab83d802.png)
     * If this action item isn't visible, you'll have to search for it in __More message actions...___
