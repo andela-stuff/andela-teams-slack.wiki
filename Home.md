@@ -42,3 +42,4 @@ You no longer have to wait until the time to rate fellows on LMS or Pulse to rec
 * The users being targeted by the recorded feedback are also informed of the feedback via direct messages from the `Andela Teams` bot.
 
 ### Feedback Analytics
+_Coming soon!_
